@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Auth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+<div class="auth-wrapper" id="authWrapper">
+
+    <!-- LOGIN -->
+    <div class="auth-box login-box">
+        <h2>Login</h2>
+        <p>Masuk ke sistem</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p class="auth-link">
+            Belum punya akun?
+            <span onclick="showRegister()">Daftar</span>
+        </p>
+    </div>
+
+    <!-- REGISTER -->
+    <div class="auth-box register-box">
+        <h2>Daftar</h2>
+        <p>Buat akun baru</p>
+
+        <input type="text" id="regUser" placeholder="Username">
+        <input type="password" id="regPass" placeholder="Password">
+
+        <button onclick="register()">Daftar</button>
+
+        <p class="auth-link">
+            Sudah punya akun?
+            <span onclick="showLogin()">Login</span>
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

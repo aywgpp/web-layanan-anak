@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+   <div class="layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar">
+
+        <h2>⚡</h2>
+
+        <a href="home.html">🏠 <span>Home</span></a>
+        <a href="laporan.html">📄 <span>Laporan</span></a>
+
+        <button onclick="logout()">🚪 <span>Logout</span></button>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="main">
+
+        <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+
+        <div class="card">
+            <h1>Dashboard</h1>
+            <p>Selamat datang di sistem pelaporan</p>
+        </div>
+
+    </div>
+
+</div>
+
+        <div class="card">
+            <h2>Quick Access</h2>
+            <button onclick="goTo('laporan.html')">Buat Laporan</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

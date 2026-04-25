@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Laporan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <button onclick="logout()">Logout</button>
+</nav>
+
+<div class="container">
+
+    <!-- FORM -->
+    <div class="card">
+        <h2>Form Laporan</h2>
+
+        <input id="nama" placeholder="Nama (opsional)">
+
+        <select id="jenis">
+            <option>Bullying</option>
+            <option>Kekerasan</option>
+            <option>Kesehatan Mental</option>
+        </select>
+
+        <textarea id="deskripsi" placeholder="Deskripsi"></textarea>
+
+        <button onclick="kirimLaporan()">Kirim</button>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="card">
+        <h2>Dashboard</h2>
+
+        <p>Total: <span id="total"></span></p>
+        <p>Bullying: <span id="bullying"></span></p>
+        <p>Kekerasan: <span id="kekerasan"></span></p>
+        <p>Mental: <span id="mental"></span></p>
+    </div>
+
+    <!-- LIST -->
+    <div class="card">
+        <h2>Laporan Masuk</h2>
+
+        <select id="filter" onchange="tampilkanLaporan()">
+            <option value="Semua">Semua</option>
+            <option value="Bullying">Bullying</option>
+            <option value="Kekerasan">Kekerasan</option>
+            <option value="Kesehatan Mental">Kesehatan Mental</option>
+        </select>
+
+        <div id="listLaporan"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
